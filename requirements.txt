@@ -1,0 +1,8 @@
+pandas
+spacy
+networkx
+pyvis
+en-core-web-sm
+
+# Download English model after installation:
+# python -m spacy download en_core_web_sm
